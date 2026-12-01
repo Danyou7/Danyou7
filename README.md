@@ -12,7 +12,8 @@ I like turning messy data into insights and models that actually help people dec
 - 🖥️ Former Lab Assistant at **HPC Gunadarma (NVIDIA DGX team)** — guided students in ML/DS practicums
 - 🏆 3rd place, **Fesmaro 2025** Big Data Competition (team member)
 - 📚 Participant & assistant at **LePKom Gunadarma** Data Science course
-- 🌱 Currently learning: SQL, time-series forecasting
+- 🚀 Currently: taking models beyond notebooks — serving them with FastAPI, Docker & Streamlit
+- 💼 Open to Data Science / Data Analyst internships
 
 ### 🛠️ Tools & Tech
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
