@@ -27,12 +27,18 @@ I like turning messy data into insights and models that actually help people dec
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
 ### 📂 Featured Projects
+## 📂 Featured Projects
+
 | Project | Description | Stack |
 |---|---|---|
-| [**Food Price Forecasting**](https://github.com/Danyou7/food-price-forecasting) | Forecasting Indonesian staple food prices 2 weeks ahead — EDA, Looker Studio dashboard, walk-forward backtests, ARIMA / Prophet / LightGBM vs naive baselines | Python, Pandas, LightGBM, Prophet, Looker Studio |
-| [**Telcosense**](https://github.com/Danyou7/testtelcoAsah) | Capstone project (Asah Dicoding x Accenture) — I worked on the ML side in a 5-person team | Python, ML |
-| [**Fesmaro 2025**](https://github.com/Danyou7/Analisis-Big-Data-Fesmaro) | Big data competition solution — 3rd place | Python, data analysis |
+| [Credit Default Prediction](https://github.com/Danyou7/credit-default-prediction) | Predicting loan default on Home Credit data (307k applications, 7 tables) — SQL feature engineering, fair model comparison, calibrated XGBoost (hold-out Gini 0.58), cost-based decision threshold, SHAP-based reason codes | Python, SQL, XGBoost, SHAP, MLflow |
+| [Indonesian Summarization & Review Insights](https://github.com/Danyou7/indo-summarization-review-insights) | Benchmarking Indonesian news summarization (Lead-3, TextRank, fine-tuned IndoBART & IndoNanoT5) with ROUGE, BERTScore, bootstrap tests and human evaluation, then applying it to summarize Google Play reviews | Python, Hugging Face Transformers, PyTorch |
+| [Food Price Forecasting](https://github.com/Danyou7/food-price-forecasting) | Forecasting Indonesian staple food prices 2 weeks ahead — EDA, Looker Studio dashboard, walk-forward backtests, ARIMA / Prophet / LightGBM vs naive baselines | Python, Pandas, LightGBM, Prophet, Looker Studio |
 
+### 🤝 Team & Competition Work
+
+- **Telcosense** — Capstone project (Asah by Dicoding x Accenture); I worked on the ML side in a 5-person team
+- **Fesmaro 2025** — Big data competition solution, 3rd place (team member)
 ### 📫 Let's Connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danu-tirta)
 
